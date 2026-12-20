@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'https://your-actual-render-url.onrender.com/api',
+  baseURL: 'https://todo-app-backend-z46m.onrender.com',
 });
 
 API.interceptors.request.use((req) => {
