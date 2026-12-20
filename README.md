@@ -2,8 +2,8 @@
 
 A full stack task management application with user authentication, built as a portfolio project to demonstrate full stack development skills.
 
-🔗 **Live Demo:** [your-deployed-link-here]
-🔗 **Backend API:** [your-render-link-here]
+🔗 **Live Demo:** (https://todo-app-six-virid-93.vercel.app)
+🔗 **Backend API:** (https://todo-app-backend-z46m.onrender.com)
 
 ## Features
 
@@ -95,4 +95,4 @@ npm start
 
 ---
 
-Built by [Your Name] — [your-portfolio-link] | [your-linkedin] | [your-github]
+Built by Hiral Parekh — [your-portfolio-link] | [your-linkedin] | https://github.com/hiru123
